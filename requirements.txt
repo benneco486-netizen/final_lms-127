@@ -1,0 +1,7 @@
+streamlit
+sqlalchemy
+python-dotenv
+google-generativeai
+requests
+pydantic
+email-validator

@@ -1,0 +1,31 @@
+# API Keys and secrets - NEVER commit these
+.env
+*.env
+
+# SQLite database (auto-generated)
+*.db
+lms.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit cache
+.streamlit/secrets.toml
